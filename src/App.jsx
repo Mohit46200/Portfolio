@@ -14,8 +14,8 @@ const PROFILE_PHOTO = "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/4Q2mRX
   email: "mohit22600@gmail.com",
   github: "https://github.com/Mohit46200",
   githubLabel: "github.com/Mohit46200",
-  linkedin: "https://www.linkedin.com/in/mohit-kumar-verma-07066437a/",
-  linkedinLabel: "linkedin.com/in/mohit-kumar-verma",
+  linkedin: "https://www.linkedin.com/in/mohit-kumar-verma-mkv/",
+  linkedinLabel: "linkedin.com/in/mohit-kumar-verma-mkv",
 };
 
 const PROJECTS = [
@@ -51,18 +51,21 @@ const PROJECTS = [
   },
   {
     code: "BUILD-03",
-    title: "AI Mail Sorting",
-    status: "NOT DEPLOYED",
+    title: "Hostel Management Web App",
+    status: "LIVE",
     description:
-      "A Gmail assistant that sorts your inbox for you. Sign in with Google, pick a date range, and the app fetches your emails, uses AI to sort each one into important, spam, fraud or other, and drafts replies for the important ones, which you can edit, copy or save as Gmail drafts. Nothing is ever sent automatically.",
+      "A hostel management tool for SLIET with a responsive landing page and a working demo app. Wardens and students log in separately: students request rooms and raise complaints, while wardens approve bookings, allocate rooms, track complaints and manage the mess menu and announcements from one dashboard.",
     points: [
-      "Secure Google OAuth sign-in with the Gmail API (no passwords handled by the app)",
-      "Gemini classifies each email as important, spam, fraud or other",
-      "GPT writes reply drafts for important emails",
-      "Edit, copy, or save replies straight to Gmail drafts",
-      "Prompts treat email content as untrusted to resist prompt injection",
+      "Separate warden and student logins with role-based views",
+      "Students request rooms and raise complaints; wardens approve, allocate or vacate rooms",
+      "Warden dashboard with room occupancy, recent complaints, today's mess menu and announcements",
+      "Complaint tracking with categories, priority and status updates",
+      "Responsive landing page with features, pricing plans and a validated demo request form",
+      "Data saved in localStorage, so the demo works without a backend",
     ],
-    stack: ["Node.js", "Express", "Gmail API", "Google OAuth", "Gemini API", "OpenAI API", "Jev AI", "JavaScript"],
+    stack: ["React", "Vite", "JavaScript", "CSS Grid & Flexbox", "localStorage"],
+    href: "https://techfest.memohit.space/",
+    href2: "https://github.com/Mohit46200/Phantom-Pixels"
   },
   {
     code: "BUILD-04",
